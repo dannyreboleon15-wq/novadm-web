@@ -498,7 +498,48 @@
     });
   }
 
+  /**
+   * Animación de carga inicial rápida y fluida con respaldo de seguridad
+   */
+  function initPreloader() {
+    const preloader = document.getElementById("preloader");
+    if (!preloader) {
+      document.body.classList.remove("is-loading");
+      return;
+    }
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let dismissed = false;
+
+    function dismiss() {
+      if (dismissed) return;
+      dismissed = true;
+      preloader.classList.add("is-done");
+      document.body.classList.remove("is-loading");
+      window.setTimeout(() => {
+        if (preloader.parentNode) {
+          preloader.remove();
+        }
+      }, 540);
+    }
+
+    if (reducedMotion) {
+      dismiss();
+      return;
+    }
+
+    // Mínimo breve para lucir la barra de carga sin hacer esperar al usuario
+    const minDelay = window.setTimeout(dismiss, 720);
+
+    // Respaldo absoluto para que nunca pueda quedar bloqueada
+    window.setTimeout(() => {
+      window.clearTimeout(minDelay);
+      dismiss();
+    }, 1800);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    initPreloader();
     initScrollReveal();
     showcaseController = initVideoShowcase();
     initTutorialPlayer();

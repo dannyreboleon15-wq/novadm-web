@@ -370,7 +370,7 @@
           </div>
         </div>
 
-        <!-- VIDEO TUTORIAL OFICIAL DE INSTALACIÓN (YOUTUBE) -->
+        <!-- VIDEO TUTORIAL OFICIAL DE INSTALACIÓN (LOCAL EN LA PÁGINA) -->
         <div id="tutorial-pc" class="band">
           <div class="container">
             <div class="tutorial-video-card reveal">
@@ -379,40 +379,58 @@
                   <div class="section-eyebrow">VIDEO TUTORIAL DE INSTALACIÓN</div>
                   <h2 class="section-title">Aprende a instalarlo en 2 minutos</h2>
                   <p class="section-desc">
-                    Mira el video paso a paso en YouTube donde te muestro exactamente cómo descargar
-                    NovaDM, instalar el programa y activar la extensión en Chrome o Edge sin complicaciones.
+                    Mira el video paso a paso aquí mismo sin salir de la página: te muestro
+                    exactamente cómo descargar NovaDM, instalar el programa y activar la extensión
+                    en Chrome o Edge sin complicaciones.
                   </p>
                   <div class="tutorial-video-actions">
-                    <a
-                      href="https://youtu.be/kxqFNkfajbA"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <button
+                      type="button"
                       class="btn-action btn-action-white"
+                      data-tutorial-play-btn
                     >
                       <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/>
+                        <polygon points="7 5 20 12 7 19 7 5" />
                       </svg>
-                      <span>Ver tutorial en YouTube</span>
-                    </a>
+                      <span>Reproducir tutorial aquí</span>
+                    </button>
                     <a
                       href="https://youtube.com/@sobrevivinetedigital"
                       target="_blank"
                       rel="noopener noreferrer"
                       class="btn-action btn-action-ghost"
                     >
-                      <span>Suscribirme al canal</span>
+                      <span>Ir al canal de YouTube</span>
                     </a>
                   </div>
                 </div>
 
-                <div class="yt-embed-frame">
-                  <iframe
-                    src="https://www.youtube.com/embed/kxqFNkfajbA?rel=0"
-                    title="Tutorial oficial de instalación de NovaDM en Windows"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen
-                  ></iframe>
+                <div class="tutorial-video-frame" data-tutorial-player>
+                  <video
+                    id="pc-tutorial-video"
+                    class="tutorial-html5-video"
+                    controls
+                    playsinline
+                    preload="none"
+                    poster="assets/img/PC/Interfaz de Nova DM.png"
+                  >
+                    <source src="assets/img/PC/TutorialPC-YouTube.mp4" type="video/mp4" />
+                    Tu navegador no soporta la reproducción de video HTML5.
+                  </video>
+
+                  <button
+                    type="button"
+                    class="tutorial-play-overlay"
+                    data-tutorial-overlay
+                    aria-label="Reproducir video tutorial de instalación"
+                  >
+                    <span class="tutorial-play-ring">
+                      <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+                        <polygon points="7 5 20 12 7 19 7 5" />
+                      </svg>
+                    </span>
+                    <span class="tutorial-play-label">Ver tutorial de instalación (con audio)</span>
+                  </button>
                 </div>
               </div>
             </div>

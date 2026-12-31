@@ -456,9 +456,52 @@
     });
   }
 
+  /**
+   * Reproductor del video tutorial de instalación (bajo demanda con audio)
+   */
+  function initTutorialPlayer() {
+    const video = document.getElementById("pc-tutorial-video");
+    const overlay = document.querySelector("[data-tutorial-overlay]");
+    const actionBtn = document.querySelector("[data-tutorial-play-btn]");
+    if (!video) return;
+
+    function startTutorial() {
+      // Pausa cualquier vista previa en segundo plano para ahorrar recursos
+      document.querySelectorAll("[data-showcase-video]").forEach((v) => {
+        if (!v.paused) v.pause();
+      });
+
+      if (overlay) overlay.classList.add("is-hidden");
+      video.muted = false;
+      video.play().catch(() => {
+        if (overlay) overlay.classList.remove("is-hidden");
+      });
+    }
+
+    if (overlay) {
+      overlay.addEventListener("click", startTutorial);
+    }
+
+    if (actionBtn) {
+      actionBtn.addEventListener("click", () => {
+        video.scrollIntoView({ behavior: "smooth", block: "center" });
+        startTutorial();
+      });
+    }
+
+    video.addEventListener("play", () => {
+      if (overlay) overlay.classList.add("is-hidden");
+    });
+
+    video.addEventListener("ended", () => {
+      if (overlay) overlay.classList.remove("is-hidden");
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initScrollReveal();
     showcaseController = initVideoShowcase();
+    initTutorialPlayer();
     initTabs();
     initAccordions();
     initCopyButtons();

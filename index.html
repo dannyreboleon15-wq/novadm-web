@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070709" />
+  <meta
+    name="description"
+    content="Descarga oficial de NovaDM para Windows, Android y iPhone. Descarga videos, música y archivos a máxima velocidad, gratis y sin anuncios."
+  />
+  <meta property="og:title" content="NovaDM — Descarga Oficial (PC, Android y iPhone)" />
+  <meta
+    property="og:description"
+    content="Descarga videos, música y archivos a máxima velocidad. Gratis y sin anuncios."
+  />
+  <meta property="og:type" content="website" />
+
+  <title>NovaDM — Descarga Oficial y Guía Visual</title>
+
+  <!-- Favicon real exportado desde assets/icons/icon.ico -->
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+  <link rel="shortcut icon" href="assets/icons/icon.ico" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-platform="windows">
+  <!-- Atmósfera estilo Raycast a pantalla completa -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="light-beam beam-primary"></div>
+    <div class="light-beam beam-secondary"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <!-- =========================================================================
+       BARRA SUPERIOR DE ANCHO COMPLETO (CRISTAL ESMERILADO)
+       ========================================================================= -->
+  <header class="topbar-wrap">
+    <nav class="topbar" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-brand">
+        <img
+          src="assets/icons/logo-novadm.png"
+          alt="Logo de NovaDM"
+          class="nav-logo"
+          width="32"
+          height="32"
+        />
+        <span class="nav-brand-name">NovaDM</span>
+        <span class="nav-brand-tag">Oficial</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#plataforma">Plataformas</a>
+        <a href="#guia-activa">Vista previa</a>
+        <a href="#tutorial-pc">Tutorial</a>
+        <a href="#funciones">Funciones</a>
+        <a href="#soporte">Soporte</a>
+      </div>
+
+      <div class="nav-right">
+        <a
+          href="https://youtube.com/@sobrevivinetedigital"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-yt-link"
+          title="Canal oficial de YouTube"
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/>
+          </svg>
+          <span>YouTube</span>
+        </a>
+        <a href="#plataforma" id="nav-download-cta" class="nav-cta">
+          <span>Descargar</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio" class="page-main">
+    <!-- =======================================================================
+         HERO CINEMATOGRÁFICO A PANTALLA COMPLETA
+         ======================================================================= -->
+    <section class="hero-band">
+      <div class="container hero">
+        <div class="hero-icon-orb reveal">
+          <img
+            src="assets/icons/logo-novadm.png"
+            alt="NovaDM"
+            class="hero-app-icon"
+            width="76"
+            height="76"
+          />
+        </div>
+
+        <div class="os-pill reveal" style="--delay: 60ms" id="os-badge" aria-live="polite">
+          <span class="os-pill-dot" aria-hidden="true"></span>
+          <span id="os-badge-text">Detectando tu dispositivo...</span>
+        </div>
+
+        <h1 class="hero-title reveal" style="--delay: 120ms">
+          Descarga todo.<br />
+          <span class="hero-title-accent">A máxima velocidad.</span>
+        </h1>
+
+        <p class="hero-subtitle reveal" style="--delay: 180ms">
+          Descarga videos, música y archivos en <strong>Windows</strong>, <strong>Android</strong> y <strong>iPhone</strong>.
+          Con navegador integrado sin anuncios, convertidor multimedia y actualizaciones automáticas.
+        </p>
+
+        <div class="hero-actions reveal" style="--delay: 240ms">
+          <a
+            href="https://github.com/dannyreboleon15-wq/Novadm/releases/tag/v1.3.5"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="hero-primary-cta"
+            class="btn-hero-white"
+          >
+            <img
+              src="assets/icons/icon-windows.svg"
+              alt=""
+              id="hero-cta-icon"
+              class="btn-hero-icon"
+              width="18"
+              height="18"
+              aria-hidden="true"
+            />
+            <span id="hero-cta-label">Descargar NovaDM para Windows</span>
+          </a>
+
+          <a href="#guia-activa" class="btn-hero-ghost">
+            <span>Explorar vista previa y guía</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </a>
+        </div>
+
+        <p class="hero-meta reveal" style="--delay: 300ms" id="hero-meta-text">
+          Windows v1.3.5 · Android v2.3.0 · iPhone (En mantenimiento)
+        </p>
+
+        <!-- Franja rápida de estadísticas / beneficios clave -->
+        <div class="hero-highlights reveal" style="--delay: 340ms">
+          <div class="highlight-item">
+            <strong>100% Gratis</strong>
+            <span>Sin suscripciones ni anuncios</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <strong>NovaCat incluido</strong>
+            <span>Navegador con AdBlock integrado</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <strong>Todo en uno</strong>
+            <span>Descarga, convierte y recorta</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <strong>Multiplataforma</strong>
+            <span>PC, Android y iPhone</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SELECTOR DE PLATAFORMA (PESTAÑAS SEGMENTADAS)
+         ======================================================================= -->
+    <section id="plataforma" class="band-tight">
+      <div class="container platform-selector-wrap reveal">
+        <div class="selector-caption">Elige tu dispositivo para ver su descarga, vista previa y tutorial</div>
+        <div class="tabs-track" role="tablist" aria-label="Versiones de NovaDM">
+          <button
+            type="button"
+            class="tab-pill"
+            id="tab-windows"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-windows"
+            data-target="windows"
+          >
+            <img src="assets/icons/icon-windows.svg" alt="" class="tab-pill-icon" width="18" height="18" aria-hidden="true" />
+            <span>Windows PC</span>
+          </button>
+
+          <button
+            type="button"
+            class="tab-pill"
+            id="tab-android"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-android"
+            data-target="android"
+          >
+            <img src="assets/icons/icon-android.svg" alt="" class="tab-pill-icon" width="18" height="18" aria-hidden="true" />
+            <span>Android</span>
+          </button>
+
+          <button
+            type="button"
+            class="tab-pill"
+            id="tab-ios"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-ios"
+            data-target="ios"
+          >
+            <img src="assets/icons/icon-ios.svg" alt="" class="tab-pill-icon" width="18" height="18" aria-hidden="true" />
+            <span>iPhone (iOS)</span>
+            <span class="tab-status-dot" title="En mantenimiento" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         PANELES POR PLATAFORMA (ANCHO COMPLETO)
+         ======================================================================= -->
+    <div id="guia-activa" class="panels-root">
+
+      <!-- =====================================================================
+           1. PANEL WINDOWS PC
+           ===================================================================== -->
+      <section
+        id="panel-windows"
+        class="platform-panel"
+        role="tabpanel"
+        aria-labelledby="tab-windows"
+        hidden
+      >
+        <!-- VISTA PREVIA AUTOMÁTICA A PANTALLA ANCHA (PRESENTACIÓN EN VIDEO) -->
+        <div class="band">
+          <div class="container showcase-section reveal">
+            <div class="section-eyebrow">VISTA PREVIA EN VIVO · WINDOWS PC</div>
+            <h2 class="section-title">Mira NovaDM en acción.</h2>
+            <p class="section-desc">
+              Presentación automática de la interfaz, captura en YouTube, navegador NovaCat y
+              convertidor integrado. Cambia de módulo abajo para ver cada función.
+            </p>
+
+            <div class="showcase-frame showcase-wide" data-showcase="pc">
+              <div class="showcase-chrome">
+                <div class="chrome-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="chrome-title" data-showcase-title>Vista previa — Interfaz principal de NovaDM</div>
+                <div class="chrome-badge">
+                  <span class="live-pulse" aria-hidden="true"></span>
+                  <span>Vista previa</span>
+                </div>
+              </div>
+
+              <div class="showcase-viewport">
+                <video
+                  class="showcase-video"
+                  data-showcase-video
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  poster="assets/img/PC/Interfaz de Nova DM.png"
+                >
+                  <source src="assets/img/PC/Vista Previa de Nova DM Pc.mp4" type="video/mp4" />
+                </video>
+
+                <!-- Controles sutiles flotantes sobre la presentación -->
+                <div class="showcase-controls">
+                  <button type="button" class="showcase-ctrl-btn" data-toggle-play aria-label="Pausar o reanudar vista previa">
+                    <span data-play-state-label>Pausar</span>
+                  </button>
+                  <button type="button" class="showcase-ctrl-btn" data-toggle-fullscreen aria-label="Ver vista previa en pantalla completa">
+                    <span>Pantalla completa</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Dock interactivo para alternar los 4 fragmentos de presentación -->
+              <div class="showcase-dock" role="tablist" aria-label="Vistas previas de NovaDM PC">
+                <button
+                  type="button"
+                  class="dock-item is-active"
+                  data-dock-btn
+                  data-title="Vista previa — Interfaz principal de NovaDM"
+                  data-poster="assets/img/PC/Interfaz de Nova DM.png"
+                  data-video="assets/img/PC/Vista Previa de Nova DM Pc.mp4"
+                >
+                  <span class="dock-dot"></span>
+                  <span>Interfaz PC</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="dock-item"
+                  data-dock-btn
+                  data-title="Vista previa — Botón emergente en YouTube"
+                  data-poster="assets/img/PC/Interfaz de Nova DM.png"
+                  data-video="assets/img/PC/Ventana Emergente de Descarga Youtube.mp4"
+                >
+                  <span class="dock-dot"></span>
+                  <span>Descarga YouTube</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="dock-item"
+                  data-dock-btn
+                  data-title="Vista previa — Navegador interno NovaCat"
+                  data-poster="assets/img/PC/Captura de Vista Previa del Navegador Nova Cap.png"
+                  data-video="assets/img/PC/Vista previa del Navegador Interno Nova Cat.mp4"
+                >
+                  <span class="dock-dot"></span>
+                  <span>NovaCat</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="dock-item"
+                  data-dock-btn
+                  data-title="Vista previa — Compresor, convertidor y recortador"
+                  data-poster="assets/img/PC/Captura de Vista Previa del Convertidor.png"
+                  data-video="assets/img/PC/Vista Previa del Compresor y recortador de Video.mp4"
+                >
+                  <span class="dock-dot"></span>
+                  <span>Convertidor</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DESCARGA WINDOWS -->
+        <div class="band-tight">
+          <div class="container">
+            <div class="bento-download-card spotlight-card reveal">
+              <div class="bento-download-top">
+                <div>
+                  <span class="eyebrow-chip">Windows 10 / 11 · v1.3.5</span>
+                  <h3>Descarga NovaDM para Windows</h3>
+                  <p class="muted-copy">
+                    El programa ya trae la extensión incluida, pero por ahora se activa manualmente
+                    en el navegador una sola vez (en una futura actualización será automático).
+                    Funciona igual en <strong>Google Chrome</strong> y <strong>Microsoft Edge</strong>.
+                  </p>
+                </div>
+                <a
+                  href="https://github.com/dannyreboleon15-wq/Novadm/releases/tag/v1.3.5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-action-white"
+                >
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  <span>Descargar NovaDM para Windows</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO TUTORIAL OFICIAL DE INSTALACIÓN (YOUTUBE) -->
+        <div id="tutorial-pc" class="band">
+          <div class="container">
+            <div class="tutorial-video-card reveal">
+              <div class="tutorial-video-grid">
+                <div class="tutorial-video-info">
+                  <div class="section-eyebrow">VIDEO TUTORIAL DE INSTALACIÓN</div>
+                  <h2 class="section-title">Aprende a instalarlo en 2 minutos</h2>
+                  <p class="section-desc">
+                    Mira el video paso a paso en YouTube donde te muestro exactamente cómo descargar
+                    NovaDM, instalar el programa y activar la extensión en Chrome o Edge sin complicaciones.
+                  </p>
+                  <div class="tutorial-video-actions">
+                    <a
+                      href="https://youtu.be/kxqFNkfajbA"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-action btn-action-white"
+                    >
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/>
+                      </svg>
+                      <span>Ver tutorial en YouTube</span>
+                    </a>
+                    <a
+                      href="https://youtube.com/@sobrevivinetedigital"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-action btn-action-ghost"
+                    >
+                      <span>Suscribirme al canal</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="yt-embed-frame">
+                  <iframe
+                    src="https://www.youtube.com/embed/kxqFNkfajbA?rel=0"
+                    title="Tutorial oficial de instalación de NovaDM en Windows"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- GUÍA ESCRITA PASO A PASO WINDOWS -->
+        <div class="band-tight">
+          <div class="container">
+            <div class="section-header-left reveal">
+              <div class="section-eyebrow">GUÍA ESCRITA · 7 PASOS</div>
+              <h2 class="section-title">Activa la extensión en Chrome o Edge</h2>
+            </div>
+
+            <ol class="bento-steps">
+              <li class="step-tile spotlight-card reveal" style="--delay: 0ms">
+                <span class="step-index">01</span>
+                <div class="step-content">
+                  <h4>Descarga e instala NovaDM</h4>
+                  <p>Baja el instalador oficial desde el enlace de arriba e instálalo normalmente en tu PC.</p>
+                </div>
+              </li>
+
+              <li class="step-tile spotlight-card reveal" style="--delay: 50ms">
+                <span class="step-index">02</span>
+                <div class="step-content">
+                  <h4>Abre la carpeta de la extensión</h4>
+                  <p>
+                    Abre NovaDM, ve a <strong>Ayuda → Extensión</strong> (ahí también tienes la guía)
+                    y haz clic en <strong>"Abrir carpeta"</strong>.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-tile spotlight-card reveal" style="--delay: 100ms">
+                <span class="step-index">03</span>
+                <div class="step-content">
+                  <h4>Guárdala en un lugar fijo</h4>
+                  <p>
+                    <strong>Copia o corta</strong> esa carpeta y pégala en un sitio donde la encuentres fácil
+                    (por ejemplo, en <em>Documentos</em> o en la carpeta anterior).
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-tile step-tile-wide spotlight-card reveal" style="--delay: 140ms">
+                <span class="step-index">04</span>
+                <div class="step-content">
+                  <h4>Abre las extensiones de tu navegador</h4>
+                  <p>Copia la dirección de tu navegador, pégala en la barra superior y pulsa Enter:</p>
+                  <div class="code-copy-grid">
+                    <div class="code-copy-pill">
+                      <span class="browser-tag">Google Chrome</span>
+                      <code>chrome://extensions</code>
+                      <button type="button" class="mini-copy-btn" data-copy="chrome://extensions">
+                        <span class="copy-label">Copiar</span>
+                      </button>
+                    </div>
+                    <div class="code-copy-pill">
+                      <span class="browser-tag">Microsoft Edge</span>
+                      <code>edge://extensions</code>
+                      <button type="button" class="mini-copy-btn" data-copy="edge://extensions">
+                        <span class="copy-label">Copiar</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="step-tile spotlight-card reveal" style="--delay: 180ms">
+                <span class="step-index">05</span>
+                <div class="step-content">
+                  <h4>Enciende Modo de desarrollador</h4>
+                  <p>Activa el interruptor de <strong>Modo de desarrollador</strong> en la página de extensiones.</p>
+                </div>
+              </li>
+
+              <li class="step-tile spotlight-card reveal" style="--delay: 220ms">
+                <span class="step-index">06</span>
+                <div class="step-content">
+                  <h4>Carga la carpeta</h4>
+                  <p>
+                    Haz clic en <strong>"Cargar descomprimida"</strong> y selecciona la carpeta de la extensión
+                    que guardaste en el paso 3.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-tile step-tile-wide step-tile-success spotlight-card reveal" style="--delay: 260ms">
+                <span class="step-index">07</span>
+                <div class="step-content">
+                  <h4>¡Listo! Ya está conectada</h4>
+                  <p>
+                    La extensión quedará activada y conectada con NovaDM. Al reproducir videos verás el
+                    botón flotante para descargar con un clic:
+                  </p>
+                  <div class="mini-visual-pair">
+                    <button
+                      type="button"
+                      class="mini-shot-btn"
+                      data-lightbox-src="assets/img/PC/Ventana Emergente.png"
+                      data-lightbox-caption="Botón flotante de NovaDM sobre el video"
+                    >
+                      <img src="assets/img/PC/Ventana Emergente.png" alt="Botón flotante de NovaDM" loading="lazy" />
+                      <span>1. Botón flotante detectado</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="mini-shot-btn"
+                      data-lightbox-src="assets/img/PC/Ventana para iniciar Descarga.png"
+                      data-lightbox-caption="Ventana de confirmación para elegir calidad e iniciar descarga"
+                    >
+                      <img src="assets/img/PC/Ventana para iniciar Descarga.png" alt="Ventana para iniciar descarga" loading="lazy" />
+                      <span>2. Eliges calidad y descargas</span>
+                    </button>
+                  </div>
+                </div>
+              </li>
+            </ol>
+
+            <div class="glass-accordion reveal" style="margin-top: 16px;" data-accordion>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-win-folder">
+                <span>¿Por qué debo guardar la carpeta de la extensión en un lugar fijo?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="accordion-body" id="acc-win-folder" hidden>
+                <p>
+                  Chrome y Edge cargan la extensión directamente desde esa carpeta cada vez que abres
+                  el navegador. Si la dejas en un lugar seguro (como <em>Documentos</em>) sin borrarla
+                  ni moverla, funcionará siempre sin errores.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           2. PANEL ANDROID
+           ===================================================================== -->
+      <section
+        id="panel-android"
+        class="platform-panel"
+        role="tabpanel"
+        aria-labelledby="tab-android"
+        hidden
+      >
+        <div class="band-tight">
+          <div class="container">
+            <div class="bento-download-card bento-download-android spotlight-card reveal">
+              <div class="bento-download-top">
+                <div>
+                  <span class="eyebrow-chip chip-emerald">Android · v2.3.0 (APK Oficial)</span>
+                  <h3>Descarga NovaDM para Android</h3>
+                  <p class="muted-copy">
+                    Se descarga e instala directo desde aquí y <strong>se actualiza automáticamente</strong>
+                    dentro de la app — no tendrás que volver a descargarla manualmente.
+                  </p>
+                </div>
+                <a
+                  href="https://github.com/dannyreboleon15-wq/NovaDM-Android-Releases/releases/tag/v2.3.0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-action-white"
+                >
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  <span>Descargar NovaDM para Android (APK)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="band">
+          <div class="container">
+            <div class="section-header-left reveal">
+              <div class="section-eyebrow">COMO SNAPTUBE Y ADM, SIN ANUNCIOS</div>
+              <h2 class="section-title">Vista previa de todo lo que incluye en Android</h2>
+              <p class="section-desc">Toca cualquier captura para ampliarla en pantalla completa.</p>
+            </div>
+
+            <div class="bento-grid-2">
+              <article class="media-bento-card spotlight-card glow-emerald reveal" style="--delay: 0ms">
+                <div class="media-bento-copy">
+                  <span class="mini-num">01 · DESCARGA AL INSTANTE</span>
+                  <h4>Desde cualquier app o red social</h4>
+                  <p>
+                    Toca <strong>Compartir → Más → NovaDM</strong> en TikTok, Instagram, Facebook
+                    o YouTube, o pega el enlace directo en la pantalla principal.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="phone-frame-trigger"
+                  data-lightbox-src="assets/img/Android/Interfaz.png"
+                  data-lightbox-caption="Interfaz principal de NovaDM en Android"
+                >
+                  <div class="phone-frame">
+                    <img src="assets/img/Android/Interfaz.png" alt="Interfaz de NovaDM Android" loading="lazy" />
+                    <div class="frame-fade-bottom"></div>
+                  </div>
+                  <span class="zoom-hint">Ampliar captura</span>
+                </button>
+              </article>
+
+              <article class="media-bento-card spotlight-card glow-cyan reveal" style="--delay: 80ms">
+                <div class="media-bento-copy">
+                  <span class="mini-num">02 · NAVEGADOR INTEGRADO</span>
+                  <h4>Navegador NovaCat con AdBlock</h4>
+                  <p>
+                    Úsalo dentro de la app para navegar sin anuncios y descargar videos directo desde
+                    páginas de películas y series (como <strong>Cuevana</strong>, <strong>Pelisplus</strong> y similares).
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="phone-frame-trigger"
+                  data-lightbox-src="assets/img/Android/Una pagina en Nova Cat.png"
+                  data-lightbox-caption="Navegador integrado NovaCat detectando videos en páginas externas"
+                >
+                  <div class="phone-frame">
+                    <img src="assets/img/Android/Una pagina en Nova Cat.png" alt="Navegador integrado NovaCat en Android" loading="lazy" />
+                    <div class="frame-fade-bottom"></div>
+                  </div>
+                  <span class="zoom-hint">Ampliar captura</span>
+                </button>
+              </article>
+
+              <article class="media-bento-card spotlight-card glow-indigo reveal" style="--delay: 140ms">
+                <div class="media-bento-copy">
+                  <span class="mini-num">03 · EXTRA INTEGRADO</span>
+                  <h4>Convertidor multimedia</h4>
+                  <p>
+                    Convierte tus videos descargados a MP3, audio o diferentes formatos directamente
+                    dentro de NovaDM sin instalar apps extra.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="phone-frame-trigger"
+                  data-lightbox-src="assets/img/Android/Convertidor multimedia.png"
+                  data-lightbox-caption="Convertidor multimedia integrado en NovaDM Android"
+                >
+                  <div class="phone-frame">
+                    <img src="assets/img/Android/Convertidor multimedia.png" alt="Convertidor multimedia de NovaDM" loading="lazy" />
+                    <div class="frame-fade-bottom"></div>
+                  </div>
+                  <span class="zoom-hint">Ampliar captura</span>
+                </button>
+              </article>
+
+              <article class="media-bento-card spotlight-card glow-blue reveal" style="--delay: 200ms">
+                <div class="media-bento-copy">
+                  <span class="mini-num">04 · EDICIÓN RÁPIDA</span>
+                  <h4>Editor, recortador y rescate</h4>
+                  <p>
+                    Recorta tus videos al momento, ajusta peso o usa la herramienta de recuperación
+                    cuando un archivo se descargue dañado.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="phone-frame-trigger"
+                  data-lightbox-src="assets/img/Android/editor y recortar.png"
+                  data-lightbox-caption="Editor y recortador de video integrado en NovaDM Android"
+                >
+                  <div class="phone-frame">
+                    <img src="assets/img/Android/editor y recortar.png" alt="Editor y recortador de NovaDM Android" loading="lazy" />
+                    <div class="frame-fade-bottom"></div>
+                  </div>
+                  <span class="zoom-hint">Ampliar captura</span>
+                </button>
+              </article>
+            </div>
+
+            <div class="glass-accordion reveal" style="margin-top: 20px;" data-accordion>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-android-apk">
+                <span>¿Primera vez instalando un APK en Android? (Guía rápida)</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="accordion-body" id="acc-android-apk" hidden>
+                <ul class="clean-bullets">
+                  <li>En el enlace de GitHub, baja a la sección <strong>Assets</strong> y toca el archivo <code>.apk</code>.</li>
+                  <li>Al terminar la descarga, ábrelo y permite <strong>"Instalar apps desconocidas"</strong> si Android te lo pide.</li>
+                  <li>Listo: a partir de ahí las futuras versiones se actualizan solas dentro de la app.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           3. PANEL IPHONE (iOS)
+           ===================================================================== -->
+      <section
+        id="panel-ios"
+        class="platform-panel"
+        role="tabpanel"
+        aria-labelledby="tab-ios"
+        hidden
+      >
+        <div class="band-tight">
+          <div class="container">
+            <!-- AVISO PROMINENTE DE MANTENIMIENTO EN IPHONE -->
+            <div class="maintenance-banner reveal" role="status">
+              <div class="maintenance-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
+              </div>
+              <div class="maintenance-copy">
+                <div class="maintenance-title-row">
+                  <strong>Versión para iPhone en mantenimiento</strong>
+                  <span class="chip-amber">Solo Facebook activo</span>
+                </div>
+                <p>
+                  Esta versión de iPhone todavía está <strong>en mantenimiento</strong>. Puedes instalarla
+                  y probarla desde ahora, pero <strong>por el momento solo funciona con Facebook</strong>.
+                  Estamos trabajando para habilitar el resto de plataformas pronto.
+                </p>
+              </div>
+            </div>
+
+            <div class="bento-download-card bento-download-ios spotlight-card reveal" style="margin-top: 16px;">
+              <div class="bento-download-top">
+                <div>
+                  <span class="eyebrow-chip chip-sky">iPhone (iOS) · Acceso Directo + Atajo</span>
+                  <h3>Cómo funciona NovaDM en iPhone</h3>
+                  <p class="muted-copy">
+                    En iPhone el proceso tiene unos pasos extra porque no existe una app oficial en la
+                    App Store ni instalador directo, pero queda funcionando con un
+                    <strong>Acceso Directo + Atajo de Apple</strong>.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="band">
+          <div class="container">
+            <div class="section-header-left reveal">
+              <div class="section-eyebrow">TUTORIAL VISUAL · 3 PASOS</div>
+              <h2 class="section-title">Configúralo para probarlo en tu iPhone</h2>
+              <p class="section-desc">Toca cualquier captura para verla en pantalla completa.</p>
+            </div>
+
+            <!-- PASO 1 iOS -->
+            <article class="ios-step-card spotlight-card reveal">
+              <div class="ios-step-grid">
+                <div class="ios-step-info">
+                  <span class="step-index">01</span>
+                  <h3>Crea el acceso directo (Perfil)</h3>
+                  <p>
+                    Abre este enlace en <strong>Safari</strong>, toca el botón <strong>Compartir</strong>
+                    (cuadro con flecha hacia arriba) y elige <strong>"Agregar a la pantalla de inicio"</strong>.
+                  </p>
+
+                  <div class="ios-btn-row">
+                    <a
+                      href="https://novadm-ios.onrender.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-action btn-action-white"
+                    >
+                      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" y1="14" x2="21" y2="3" />
+                      </svg>
+                      <span>Abrir enlace en Safari</span>
+                    </a>
+
+                    <button
+                      type="button"
+                      class="btn-action btn-action-ghost"
+                      data-copy="https://novadm-ios.onrender.com/"
+                    >
+                      <span class="copy-label">Copiar enlace</span>
+                    </button>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  class="ios-shot-single"
+                  data-lightbox-src="assets/img/Ios/Pantalla de inicio y atajo de nova.jpeg"
+                  data-lightbox-caption="Así queda el acceso directo de NovaDM en la pantalla de inicio de tu iPhone"
+                >
+                  <img
+                    src="assets/img/Ios/Pantalla de inicio y atajo de nova.jpeg"
+                    alt="Acceso directo NovaDM en pantalla de inicio de iPhone"
+                    loading="lazy"
+                  />
+                  <span>Así queda en tu pantalla de inicio</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- PASO 2 iOS -->
+            <article class="ios-step-card spotlight-card reveal">
+              <div class="ios-step-grid">
+                <div class="ios-step-info">
+                  <span class="step-index">02</span>
+                  <h3>Instala el Atajo de Apple</h3>
+                  <p>
+                    Toca el botón de abajo para agregar el atajo oficial a tu iPhone y
+                    <strong>acepta los permisos</strong> la primera vez que lo uses.
+                    Comprueba en las capturas cómo debe quedar configurado.
+                  </p>
+
+                  <div class="ios-btn-row">
+                    <a
+                      href="https://www.icloud.com/shortcuts/386bd6bfe2604d50b6c1147522f05673"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-action btn-action-white"
+                    >
+                      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                      </svg>
+                      <span>Obtener Atajo de NovaDM</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="ios-shot-pair">
+                  <button
+                    type="button"
+                    class="ios-shot-thumb"
+                    data-lightbox-src="assets/img/Ios/Atajo Nova.jpeg"
+                    data-lightbox-caption="Atajo NovaDM instalado en la app Atajos de Apple"
+                  >
+                    <img src="assets/img/Ios/Atajo Nova.jpeg" alt="Atajo NovaDM en iPhone" loading="lazy" />
+                    <span>Atajo instalado</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="ios-shot-thumb"
+                    data-lightbox-src="assets/img/Ios/Asi debe tener Configurado el Atajo.jpeg"
+                    data-lightbox-caption="Configuración recomendada del Atajo de NovaDM"
+                  >
+                    <img src="assets/img/Ios/Asi debe tener Configurado el Atajo.jpeg" alt="Configuración correcta del atajo" loading="lazy" />
+                    <span>Configuración correcta</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- PASO 3 iOS -->
+            <article class="ios-step-card spotlight-card reveal">
+              <div class="ios-step-full">
+                <div class="ios-step-head">
+                  <span class="step-index">03</span>
+                  <div>
+                    <h3>Cómo usarlo (en pruebas con Facebook)</h3>
+                    <p>
+                      En <strong>Facebook</strong> (y en el resto de redes cuando finalice el mantenimiento):
+                      toca <strong>Compartir → Más</strong> en el video y selecciona el atajo de <strong>NovaDM</strong>.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="ios-storyboard">
+                  <button
+                    type="button"
+                    class="storyboard-card"
+                    data-lightbox-src="assets/img/Ios/ventana de compartir y mas.jpeg"
+                    data-lightbox-caption="Paso A: En el video de Facebook, toca Compartir y luego Más"
+                  >
+                    <div class="storyboard-img-wrap">
+                      <img src="assets/img/Ios/ventana de compartir y mas.jpeg" alt="Menú compartir y Más en iPhone" loading="lazy" />
+                    </div>
+                    <div class="storyboard-meta">
+                      <span class="story-tag">A</span>
+                      <span>Toca Compartir → Más</span>
+                    </div>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="storyboard-card"
+                    data-lightbox-src="assets/img/Ios/Ventana de compartir donde aparece el Atajo.jpeg"
+                    data-lightbox-caption="Paso B: Selecciona el atajo de NovaDM en la lista"
+                  >
+                    <div class="storyboard-img-wrap">
+                      <img src="assets/img/Ios/Ventana de compartir donde aparece el Atajo.jpeg" alt="Elegir atajo NovaDM" loading="lazy" />
+                    </div>
+                    <div class="storyboard-meta">
+                      <span class="story-tag">B</span>
+                      <span>Elige el atajo NovaDM</span>
+                    </div>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="storyboard-card"
+                    data-lightbox-src="assets/img/Ios/Ventana de Compartir donde el Atajo Finalizo su descarga.jpeg"
+                    data-lightbox-caption="Paso C: El atajo finaliza y guarda el video en tu iPhone"
+                  >
+                    <div class="storyboard-img-wrap">
+                      <img src="assets/img/Ios/Ventana de Compartir donde el Atajo Finalizo su descarga.jpeg" alt="Descarga finalizada en iPhone" loading="lazy" />
+                    </div>
+                    <div class="storyboard-meta">
+                      <span class="story-tag">C</span>
+                      <span>¡Descarga lista!</span>
+                    </div>
+                  </button>
+                </div>
+
+                <div class="warning-banner">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                  <p>
+                    <strong>Recuerda:</strong> Por ahora en iPhone el servicio está en mantenimiento y
+                    <strong>solo funciona Facebook</strong>. Además, en YouTube no funciona el menú directo
+                    de compartir con el atajo (cuando quede habilitado, se usa copiando el enlace y pegándolo
+                    dentro del acceso directo de NovaDM).
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <div class="glass-accordion reveal" data-accordion>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-ios-safari">
+                <span>¿Abriste esta página desde Instagram o Facebook y no ves "Agregar a inicio"?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="accordion-body" id="acc-ios-safari" hidden>
+                <p>
+                  Instagram y Facebook abren los enlaces en su navegador interno, que no muestra esa opción.
+                  Usa el botón <strong>"Copiar enlace"</strong> del paso 1, abre <strong>Safari</strong> en tu
+                  iPhone y pégalo ahí para agregar el acceso directo sin problema.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =======================================================================
+         SECCIÓN GENERAL DE FUNCIONES (ANCHO COMPLETO ESTILO RAYCAST)
+         ======================================================================= -->
+    <section id="funciones" class="band features-band">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <div class="section-eyebrow">¿POR QUÉ NOVADM?</div>
+          <h2 class="section-title">Diseñado para descargar sin estorbos.</h2>
+          <p class="section-desc">
+            Pensado desde cero para ser rápido, ligero y darte todas las herramientas en un solo lugar,
+            sin ventanas emergentes ni publicidad invasiva.
+          </p>
+        </div>
+
+        <div class="capabilities-grid">
+          <article class="cap-card spotlight-card reveal" style="--delay: 0ms">
+            <div class="cap-icon cap-cyan">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Máxima velocidad</h3>
+            <p>Aprovecha toda tu conexión para descargar videos en HD/4K, música y archivos grandes sin límites artificiales.</p>
+          </article>
+
+          <article class="cap-card spotlight-card reveal" style="--delay: 70ms">
+            <div class="cap-icon cap-emerald">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Cero anuncios molestos</h3>
+            <p>Gratis de verdad. Sin banners invasivos, sin pop-ups engañosos y con bloqueador de anuncios en el navegador NovaCat.</p>
+          </article>
+
+          <article class="cap-card spotlight-card reveal" style="--delay: 140ms">
+            <div class="cap-icon cap-indigo">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3>Navegador NovaCat integrado</h3>
+            <p>Entra a webs de películas, series y contenido externo (como Cuevana o Pelisplus) y detecta los videos en 1 clic.</p>
+          </article>
+
+          <article class="cap-card spotlight-card reveal" style="--delay: 210ms">
+            <div class="cap-icon cap-blue">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18" />
+                <line x1="7" y1="2" x2="7" y2="22" />
+                <line x1="17" y1="2" x2="17" y2="22" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+              </svg>
+            </div>
+            <h3>Convertidor, compresor y editor</h3>
+            <p>Convierte videos a MP3, comprime archivos pesados, recorta clips y recupera descargas dañadas sin salir de la app.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         FOOTER DE ANCHO COMPLETO CON INSTAGRAM, FACEBOOK Y YOUTUBE
+         ======================================================================= -->
+    <footer id="soporte" class="site-footer-band">
+      <div class="container site-footer reveal">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img src="assets/icons/logo-novadm.png" alt="NovaDM" width="34" height="34" />
+            <div>
+              <p class="footer-credit">Creado por <strong>Sobreviviente Digital</strong> 🧭</p>
+              <p class="footer-note">
+                ¿Tienes dudas al instalar? Escríbeme por mensaje privado en Instagram o Facebook,
+                o mira las guías en YouTube.
+              </p>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a
+              href="https://instagram.com/sobrevivientedigital/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+              <span>Instagram</span>
+            </a>
+
+            <a
+              href="https://facebook.com/sobrevivientedigitaltech"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+              <span>Facebook</span>
+            </a>
+
+            <a
+              href="https://youtube.com/@sobrevivinetedigital"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill social-pill-yt"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/>
+              </svg>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Lightbox minimalista para ampliar cualquier captura -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Vista ampliada">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Cerrar vista ampliada">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <img src="" alt="" id="lightbox-img" class="lightbox-img" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

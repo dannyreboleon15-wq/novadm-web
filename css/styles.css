@@ -35,8 +35,8 @@ body[data-platform="android"] {
 }
 
 body[data-platform="ios"] {
-  --beam-a: rgba(245, 158, 11, 0.18);
-  --beam-b: rgba(56, 189, 248, 0.22);
+  --beam-a: rgba(56, 189, 248, 0.24);
+  --beam-b: rgba(99, 102, 241, 0.24);
   --accent: #38bdf8;
   --accent-soft: rgba(56, 189, 248, 0.16);
 }
@@ -198,107 +198,156 @@ body.is-loading {
   pointer-events: none;
 }
 
-.bg-dl {
+.bg-dl-wrap {
   position: absolute;
-  color: var(--accent);
-  transition: color 500ms ease;
+  display: block;
   will-change: transform;
 }
 
+.bg-dl {
+  display: block;
+  color: var(--accent);
+  transition: color 500ms ease;
+  will-change: transform, opacity;
+}
+
+/* Posiciones distribuidas a lo largo de la pantalla */
+.wrap-1 { top: 8%; left: 5%; }
+.wrap-2 { top: 14%; right: 7%; }
+.wrap-3 { top: 38%; left: 2%; }
+.wrap-4 { top: 44%; right: 4%; }
+.wrap-5 { top: 68%; left: 10%; }
+.wrap-6 { top: 74%; right: 10%; }
+.wrap-7 { top: 26%; left: 22%; }
+.wrap-8 { top: 58%; right: 22%; }
+.wrap-9 { top: 84%; left: 32%; }
+.wrap-10 { top: 22%; right: 26%; }
+
+/* Animación continua viva (flote, balanceo horizontal, rotación suave y pulso) */
 .dl-1 {
-  top: 9%;
-  left: 6%;
-  width: 96px;
-  height: 96px;
-  opacity: 0.085;
-  filter: blur(3.5px);
+  width: 98px;
+  height: 98px;
+  --base-op: 0.11;
   --rot: -14deg;
-  animation: floatDownload 17s ease-in-out infinite alternate;
+  --dx: 16px;
+  --dy: 28px;
+  filter: blur(3px);
+  animation: driftDownload 11s ease-in-out infinite alternate;
 }
 
 .dl-2 {
-  top: 15%;
-  right: 8%;
-  width: 124px;
-  height: 124px;
-  opacity: 0.07;
-  filter: blur(5.5px);
+  width: 126px;
+  height: 126px;
+  --base-op: 0.095;
   --rot: 16deg;
-  animation: floatDownload 21s ease-in-out infinite alternate-reverse;
+  --dx: -20px;
+  --dy: 32px;
+  filter: blur(5px);
+  animation: driftDownload 14s ease-in-out -3s infinite alternate;
 }
 
 .dl-3 {
-  top: 42%;
-  left: 3%;
-  width: 68px;
-  height: 68px;
-  opacity: 0.065;
-  filter: blur(2.5px);
+  width: 72px;
+  height: 72px;
+  --base-op: 0.10;
   --rot: 11deg;
-  animation: floatDownload 15s ease-in-out infinite alternate;
+  --dx: 14px;
+  --dy: -26px;
+  filter: blur(2.2px);
+  animation: driftDownload 9.5s ease-in-out -1.5s infinite alternate;
 }
 
 .dl-4 {
-  top: 48%;
-  right: 4%;
-  width: 112px;
-  height: 112px;
-  opacity: 0.075;
-  filter: blur(5px);
+  width: 114px;
+  height: 114px;
+  --base-op: 0.10;
   --rot: -12deg;
-  animation: floatDownload 19s ease-in-out infinite alternate-reverse;
+  --dx: -18px;
+  --dy: -30px;
+  filter: blur(4.5px);
+  animation: driftDownload 12.5s ease-in-out -5s infinite alternate;
 }
 
 .dl-5 {
-  bottom: 18%;
-  left: 11%;
-  width: 132px;
-  height: 132px;
-  opacity: 0.06;
-  filter: blur(6.5px);
+  width: 136px;
+  height: 136px;
+  --base-op: 0.085;
   --rot: -9deg;
-  animation: floatDownload 23s ease-in-out infinite alternate;
+  --dx: 22px;
+  --dy: 26px;
+  filter: blur(5.5px);
+  animation: driftDownload 15s ease-in-out -2s infinite alternate;
 }
 
 .dl-6 {
-  bottom: 12%;
-  right: 12%;
-  width: 82px;
-  height: 82px;
-  opacity: 0.08;
-  filter: blur(3px);
+  width: 86px;
+  height: 86px;
+  --base-op: 0.115;
   --rot: 14deg;
-  animation: floatDownload 16s ease-in-out infinite alternate-reverse;
+  --dx: -16px;
+  --dy: 24px;
+  filter: blur(2.8px);
+  animation: driftDownload 10.5s ease-in-out -4s infinite alternate;
 }
 
 .dl-7 {
-  top: 29%;
-  left: 22%;
-  width: 54px;
-  height: 54px;
-  opacity: 0.05;
-  filter: blur(2px);
+  width: 56px;
+  height: 56px;
+  --base-op: 0.08;
   --rot: -18deg;
-  animation: floatDownload 18s ease-in-out infinite alternate;
+  --dx: 12px;
+  --dy: 22px;
+  filter: blur(2px);
+  animation: driftDownload 8.8s ease-in-out -2.5s infinite alternate;
 }
 
 .dl-8 {
-  bottom: 34%;
-  right: 24%;
-  width: 62px;
-  height: 62px;
-  opacity: 0.055;
-  filter: blur(3px);
+  width: 66px;
+  height: 66px;
+  --base-op: 0.085;
   --rot: 12deg;
-  animation: floatDownload 20s ease-in-out infinite alternate-reverse;
+  --dx: -14px;
+  --dy: -22px;
+  filter: blur(2.6px);
+  animation: driftDownload 11.8s ease-in-out -6s infinite alternate;
 }
 
-@keyframes floatDownload {
+.dl-9 {
+  width: 90px;
+  height: 90px;
+  --base-op: 0.09;
+  --rot: -8deg;
+  --dx: 18px;
+  --dy: -24px;
+  filter: blur(4px);
+  animation: driftDownload 13s ease-in-out -3.5s infinite alternate;
+}
+
+.dl-10 {
+  width: 60px;
+  height: 60px;
+  --base-op: 0.075;
+  --rot: 18deg;
+  --dx: -12px;
+  --dy: 20px;
+  filter: blur(2.2px);
+  animation: driftDownload 9.2s ease-in-out -1s infinite alternate;
+}
+
+@keyframes driftDownload {
   0% {
-    transform: translate3d(0, 0, 0) rotate(var(--rot, 0deg));
+    opacity: calc(var(--base-op, 0.09) * 0.72);
+    transform: translate3d(0, 0, 0) rotate(var(--rot, 0deg)) scale(0.95);
+  }
+  50% {
+    opacity: calc(var(--base-op, 0.09) * 1.15);
+    transform: translate3d(calc(var(--dx, 14px) * 0.6), calc(var(--dy, 24px) * 0.5), 0)
+      rotate(calc(var(--rot, 0deg) + 6deg)) scale(1.04);
   }
   100% {
-    transform: translate3d(0, 18px, 0) rotate(calc(var(--rot, 0deg) + 6deg));
+    opacity: calc(var(--base-op, 0.09) * 0.88);
+    transform: translate3d(var(--dx, 14px), var(--dy, 24px), 0)
+      rotate(calc(var(--rot, 0deg) - 5deg)) scale(0.98);
   }
 }
 

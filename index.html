@@ -59,48 +59,78 @@
     <div class="light-beam beam-secondary"></div>
     <div class="bg-grid"></div>
 
-    <!-- Signos de descarga opacos y difuminados con profundidad -->
-    <div class="bg-downloads">
-      <svg class="bg-dl dl-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-      <svg class="bg-dl dl-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-      <svg class="bg-dl dl-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-      <svg class="bg-dl dl-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-      <svg class="bg-dl dl-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-      <svg class="bg-dl dl-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-      <svg class="bg-dl dl-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-      <svg class="bg-dl dl-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
+    <!-- Signos de descarga opacos y difuminados con animación continua + parallax al bajar -->
+    <div class="bg-downloads" id="bg-downloads">
+      <span class="bg-dl-wrap wrap-1" data-speed="0.22" data-rot-speed="0.015">
+        <svg class="bg-dl dl-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-2" data-speed="-0.18" data-rot-speed="-0.012">
+        <svg class="bg-dl dl-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-3" data-speed="0.30" data-rot-speed="0.02">
+        <svg class="bg-dl dl-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-4" data-speed="-0.25" data-rot-speed="-0.018">
+        <svg class="bg-dl dl-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-5" data-speed="0.16" data-rot-speed="0.01">
+        <svg class="bg-dl dl-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-6" data-speed="-0.28" data-rot-speed="0.016">
+        <svg class="bg-dl dl-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-7" data-speed="0.34" data-rot-speed="-0.022">
+        <svg class="bg-dl dl-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-8" data-speed="-0.20" data-rot-speed="0.014">
+        <svg class="bg-dl dl-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-9" data-speed="0.26" data-rot-speed="-0.015">
+        <svg class="bg-dl dl-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
+      <span class="bg-dl-wrap wrap-10" data-speed="-0.32" data-rot-speed="0.02">
+        <svg class="bg-dl dl-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </span>
     </div>
 
     <div class="bg-noise"></div>
@@ -211,7 +241,7 @@
         </div>
 
         <p class="hero-meta reveal" style="--delay: 300ms" id="hero-meta-text">
-          Windows v1.3.5 · Android v2.3.0 · iPhone (En mantenimiento)
+          Windows v1.3.5 · Android v2.3.0 · iPhone (Acceso Directo + Atajo)
         </p>
 
         <!-- Franja rápida de estadísticas / beneficios clave -->
@@ -283,7 +313,6 @@
           >
             <img src="assets/icons/icon-ios.svg" alt="" class="tab-pill-icon" width="18" height="18" aria-hidden="true" />
             <span>iPhone (iOS)</span>
-            <span class="tab-status-dot" title="En mantenimiento" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -813,35 +842,16 @@
       >
         <div class="band-tight">
           <div class="container">
-            <!-- AVISO PROMINENTE DE MANTENIMIENTO EN IPHONE -->
-            <div class="maintenance-banner reveal" role="status">
-              <div class="maintenance-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
-                </svg>
-              </div>
-              <div class="maintenance-copy">
-                <div class="maintenance-title-row">
-                  <strong>Versión para iPhone en mantenimiento</strong>
-                  <span class="chip-amber">Solo Facebook activo</span>
-                </div>
-                <p>
-                  Esta versión de iPhone todavía está <strong>en mantenimiento</strong>. Puedes instalarla
-                  y probarla desde ahora, pero <strong>por el momento solo funciona con Facebook</strong>.
-                  Estamos trabajando para habilitar el resto de plataformas pronto.
-                </p>
-              </div>
-            </div>
-
-            <div class="bento-download-card bento-download-ios spotlight-card reveal" style="margin-top: 16px;">
+            <div class="bento-download-card bento-download-ios spotlight-card reveal">
               <div class="bento-download-top">
                 <div>
-                  <span class="eyebrow-chip chip-sky">iPhone (iOS) · Acceso Directo + Atajo</span>
+                  <span class="eyebrow-chip chip-sky">iPhone (iOS) · Acceso Directo + Atajo · 100% Activo</span>
                   <h3>Cómo funciona NovaDM en iPhone</h3>
                   <p class="muted-copy">
                     En iPhone el proceso tiene unos pasos extra porque no existe una app oficial en la
-                    App Store ni instalador directo, pero queda funcionando con un
-                    <strong>Acceso Directo + Atajo de Apple</strong>.
+                    App Store ni instalador directo, pero queda funcionando excelente con un
+                    <strong>Acceso Directo + Atajo de Apple</strong> — compatible con
+                    <strong>Instagram, Facebook, TikTok y YouTube</strong>.
                   </p>
                 </div>
               </div>
@@ -853,7 +863,7 @@
           <div class="container">
             <div class="section-header-left reveal">
               <div class="section-eyebrow">TUTORIAL VISUAL · 3 PASOS</div>
-              <h2 class="section-title">Configúralo para probarlo en tu iPhone</h2>
+              <h2 class="section-title">Configúralo una vez y úsalo siempre</h2>
               <p class="section-desc">Toca cualquier captura para verla en pantalla completa.</p>
             </div>
 
@@ -965,10 +975,10 @@
                 <div class="ios-step-head">
                   <span class="step-index">03</span>
                   <div>
-                    <h3>Cómo usarlo (en pruebas con Facebook)</h3>
+                    <h3>Cómo descargar videos en tu iPhone</h3>
                     <p>
-                      En <strong>Facebook</strong> (y en el resto de redes cuando finalice el mantenimiento):
-                      toca <strong>Compartir → Más</strong> en el video y selecciona el atajo de <strong>NovaDM</strong>.
+                      En <strong>Instagram, Facebook y TikTok:</strong> toca <strong>Compartir → Más</strong>
+                      en el video y selecciona el atajo de <strong>NovaDM</strong>.
                     </p>
                   </div>
                 </div>
@@ -978,7 +988,7 @@
                     type="button"
                     class="storyboard-card"
                     data-lightbox-src="assets/img/Ios/ventana de compartir y mas.jpeg"
-                    data-lightbox-caption="Paso A: En el video de Facebook, toca Compartir y luego Más"
+                    data-lightbox-caption="Paso A: En el video, toca Compartir y luego Más"
                   >
                     <div class="storyboard-img-wrap">
                       <img src="assets/img/Ios/ventana de compartir y mas.jpeg" alt="Menú compartir y Más en iPhone" loading="lazy" />
@@ -1027,10 +1037,10 @@
                     <line x1="12" y1="17" x2="12.01" y2="17" />
                   </svg>
                   <p>
-                    <strong>Recuerda:</strong> Por ahora en iPhone el servicio está en mantenimiento y
-                    <strong>solo funciona Facebook</strong>. Además, en YouTube no funciona el menú directo
-                    de compartir con el atajo (cuando quede habilitado, se usa copiando el enlace y pegándolo
-                    dentro del acceso directo de NovaDM).
+                    <strong>Excepción importante para YouTube:</strong> En YouTube no funciona el menú
+                    directo de compartir con el atajo. Toca <strong>Compartir → Copiar enlace</strong>,
+                    abre el <strong>acceso directo (perfil) de NovaDM</strong> en tu pantalla de inicio,
+                    pega el enlace y el video se descargará automáticamente.
                   </p>
                 </div>
               </div>

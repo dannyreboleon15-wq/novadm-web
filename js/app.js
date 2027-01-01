@@ -25,12 +25,12 @@
       meta: "Android · Versión v2.3.0 · Actualizaciones automáticas dentro de la app",
     },
     ios: {
-      badge: "Detectamos que estás en iPhone (iOS) · En mantenimiento",
-      ctaLabel: "Ver estado y pasos para iPhone",
+      badge: "Detectamos que estás en iPhone (iOS)",
+      ctaLabel: "Configurar NovaDM en iPhone (iOS)",
       ctaHref: "#guia-activa",
       ctaIcon: "assets/icons/icon-ios.svg",
       external: false,
-      meta: "iPhone (iOS) · En mantenimiento (por ahora solo funciona Facebook)",
+      meta: "iPhone (iOS) · Compatible con Instagram, Facebook, TikTok y YouTube",
     },
     other: {
       badge: "Elige tu dispositivo para descargar",
@@ -538,8 +538,53 @@
     }, 1800);
   }
 
+  /**
+   * Movimiento parallax suave en los signos de descarga del fondo al hacer scroll
+   * (se suma a la animación continua CSS de flote y balanceo)
+   */
+  function initBackgroundParallax() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const wrappers = Array.from(document.querySelectorAll(".bg-dl-wrap"));
+    if (!wrappers.length) return;
+
+    let targetY = window.scrollY || 0;
+    let currentY = targetY;
+    let rafId = null;
+
+    function render() {
+      currentY += (targetY - currentY) * 0.09;
+
+      wrappers.forEach((wrap) => {
+        const speed = parseFloat(wrap.dataset.speed || "0.2");
+        const rotSpeed = parseFloat(wrap.dataset.rotSpeed || "0.015");
+        const offsetY = Math.max(-260, Math.min(260, -currentY * speed));
+        const offsetRot = Math.max(-28, Math.min(28, currentY * rotSpeed));
+        wrap.style.transform =
+          "translate3d(0, " + offsetY.toFixed(1) + "px, 0) rotate(" + offsetRot.toFixed(2) + "deg)";
+      });
+
+      if (Math.abs(targetY - currentY) > 0.25) {
+        rafId = window.requestAnimationFrame(render);
+      } else {
+        rafId = null;
+      }
+    }
+
+    function onScroll() {
+      targetY = window.scrollY || 0;
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(render);
+      }
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    render();
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initPreloader();
+    initBackgroundParallax();
     initScrollReveal();
     showcaseController = initVideoShowcase();
     initTutorialPlayer();

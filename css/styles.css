@@ -1323,6 +1323,12 @@ body.is-loading {
   border-color: rgba(56, 189, 248, 0.28);
 }
 
+.chip-muted {
+  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
 .chip-amber {
   display: inline-flex;
   align-items: center;
@@ -1716,6 +1722,19 @@ code {
   margin-bottom: 18px;
 }
 
+.ios-step-primary {
+  border-color: rgba(56, 189, 248, 0.34);
+  border-top-color: rgba(125, 211, 252, 0.5);
+  box-shadow: 0 20px 54px -26px rgba(56, 189, 248, 0.28);
+}
+
+.ios-step-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .ios-step-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -1900,6 +1919,66 @@ code {
 
 .warning-banner p {
   margin: 0;
+}
+
+/* Bloque destacado de nueva actualización: Selector de calidad en iOS */
+.ios-quality-box {
+  margin-top: 22px;
+  padding: 22px;
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse 65% 80% at 10% 0%, rgba(56, 189, 248, 0.13), transparent 68%),
+    rgba(11, 13, 19, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.ios-quality-copy h4 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-1);
+}
+
+.ios-quality-copy > p {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 0.94rem;
+}
+
+.ios-quality-copy strong {
+  color: var(--text-1);
+}
+
+.ios-quality-shot {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #0b0d12;
+  border-radius: 14px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-2);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: zoom-in;
+  transition: transform 200ms var(--ease), border-color 180ms ease;
+}
+
+.ios-quality-shot:hover {
+  transform: translateY(-2px);
+  border-color: rgba(125, 211, 252, 0.45);
+  color: var(--text-1);
+}
+
+.ios-quality-shot img {
+  width: 100%;
+  border-radius: 10px;
 }
 
 /* ==========================================================================
@@ -2320,6 +2399,11 @@ code {
 
   .ios-storyboard {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ios-quality-box {
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: 26px;
   }
 
   .capabilities-grid {

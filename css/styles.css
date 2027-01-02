@@ -1038,13 +1038,102 @@ body.is-loading {
    VIDEO TUTORIAL DE YOUTUBE (SECCIÓN DEDICADA)
    ========================================================================== */
 .tutorial-video-card {
-  padding: 26px;
+  padding: 28px;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
   border-top-color: var(--border-top);
   background:
-    radial-gradient(ellipse 60% 70% at 90% 10%, rgba(56, 189, 248, 0.12), transparent 65%),
-    linear-gradient(180deg, #13151d 0%, #0d0e13 100%);
+    radial-gradient(ellipse 65% 75% at 85% 10%, rgba(56, 189, 248, 0.16), transparent 65%),
+    linear-gradient(180deg, #141824 0%, #0d0e14 100%);
+}
+
+.tutorial-video-featured {
+  border-color: rgba(56, 189, 248, 0.34);
+  border-top-color: rgba(125, 211, 252, 0.52);
+  box-shadow:
+    0 24px 70px -24px rgba(0, 0, 0, 0.9),
+    0 0 60px -24px rgba(56, 189, 248, 0.28);
+}
+
+.featured-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: #bae6fd;
+  background: rgba(56, 189, 248, 0.15);
+  border: 1px solid rgba(56, 189, 248, 0.36);
+}
+
+.featured-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+/* Información del programa (PC) */
+.program-info-card {
+  padding: 26px;
+  margin-bottom: 24px;
+}
+
+.program-info-header h3 {
+  margin: 0 0 8px;
+  font-size: 1.38rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.program-info-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.info-mini-item {
+  padding: 15px 16px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.info-mini-item strong {
+  font-size: 0.94rem;
+  color: var(--text-1);
+}
+
+.info-mini-item span {
+  font-size: 0.87rem;
+  color: var(--text-2);
+}
+
+/* Contenedor destacado para la guía completa de la extensión */
+.extension-guide-shell {
+  padding: 28px 22px;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(ellipse 75% 45% at 50% 0%, rgba(56, 189, 248, 0.14), transparent 70%),
+    linear-gradient(180deg, rgba(20, 24, 36, 0.92) 0%, rgba(12, 13, 19, 0.96) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  border-top-color: rgba(125, 211, 252, 0.5);
+  box-shadow:
+    0 24px 70px -28px rgba(0, 0, 0, 0.92),
+    0 0 64px -28px rgba(56, 189, 248, 0.24);
+}
+
+.extension-guide-head {
+  margin-bottom: 22px;
 }
 
 .tutorial-video-grid {
@@ -2020,6 +2109,24 @@ code {
   border-color: rgba(239, 68, 68, 0.45);
 }
 
+.social-pill-mail svg {
+  color: #38bdf8;
+}
+
+.social-pill-mail:hover {
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+.footer-email-link {
+  color: #7dd3fc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-email-link:hover {
+  text-decoration: underline;
+}
+
 /* ==========================================================================
    LIGHTBOX MODAL
    ========================================================================== */
@@ -2172,6 +2279,14 @@ code {
   .tutorial-video-grid {
     grid-template-columns: 0.92fr 1.18fr;
     gap: 32px;
+  }
+
+  .program-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .extension-guide-shell {
+    padding: 34px 32px;
   }
 
   .bento-steps {

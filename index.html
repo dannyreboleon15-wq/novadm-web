@@ -155,9 +155,9 @@
 
       <div class="nav-links">
         <a href="#plataforma">Plataformas</a>
-        <a href="#guia-activa">Vista previa</a>
         <a href="#tutorial-pc">Tutorial</a>
-        <a href="#funciones">Funciones</a>
+        <a href="#guia-extension">Guía completa</a>
+        <a href="#vista-previa-pc">Interfaz</a>
         <a href="#soporte">Soporte</a>
       </div>
 
@@ -233,7 +233,7 @@
           </a>
 
           <a href="#guia-activa" class="btn-hero-ghost">
-            <span>Explorar vista previa y guía</span>
+            <span>Ver tutorial y guía completa</span>
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="6 9 12 15 18 9" />
             </svg>
@@ -325,6 +325,7 @@
 
       <!-- =====================================================================
            1. PANEL WINDOWS PC
+           Orden: Descarga → Tutorial destacado → Info + Guía completa resaltada → Vista previa de interfaz
            ===================================================================== -->
       <section
         id="panel-windows"
@@ -333,13 +334,292 @@
         aria-labelledby="tab-windows"
         hidden
       >
-        <!-- VISTA PREVIA AUTOMÁTICA A PANTALLA ANCHA (PRESENTACIÓN EN VIDEO) -->
-        <div class="band">
+        <!-- 1. DESCARGA WINDOWS -->
+        <div class="band-tight">
+          <div class="container">
+            <div class="bento-download-card spotlight-card reveal">
+              <div class="bento-download-top">
+                <div>
+                  <span class="eyebrow-chip">Windows 10 / 11 · v1.3.5</span>
+                  <h3>Descarga NovaDM para Windows</h3>
+                  <p class="muted-copy">
+                    El programa ya trae la extensión incluida, pero por ahora se activa manualmente
+                    en el navegador una sola vez (en una futura actualización será automático).
+                    Funciona igual en <strong>Google Chrome</strong> y <strong>Microsoft Edge</strong>.
+                  </p>
+                </div>
+                <a
+                  href="https://github.com/dannyreboleon15-wq/Novadm/releases/tag/v1.3.5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-action-white"
+                >
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  <span>Descargar NovaDM para Windows</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. VIDEO TUTORIAL DESTACADO (ARRIBA DE LA INTERFAZ PARA EVITAR CONFUSIONES) -->
+        <div id="tutorial-pc" class="band">
+          <div class="container">
+            <div class="tutorial-video-card tutorial-video-featured reveal">
+              <div class="tutorial-video-grid">
+                <div class="tutorial-video-info">
+                  <div class="featured-pill">
+                    <span class="featured-pill-dot" aria-hidden="true"></span>
+                    <span>IMPORTANTE · MIRA ESTE TUTORIAL PRIMERO</span>
+                  </div>
+                  <h2 class="section-title">Cómo instalar NovaDM y activar la extensión</h2>
+                  <p class="section-desc">
+                    Si es tu primera vez, mira este video de 2 minutos antes de empezar: te muestro
+                    paso a paso cómo instalar el programa y conectar la extensión en <strong>Chrome</strong>
+                    o <strong>Edge</strong> sin perderte en ningún paso.
+                  </p>
+                  <div class="tutorial-video-actions">
+                    <button
+                      type="button"
+                      class="btn-action btn-action-white"
+                      data-tutorial-play-btn
+                    >
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                        <polygon points="7 5 20 12 7 19 7 5" />
+                      </svg>
+                      <span>Reproducir tutorial aquí</span>
+                    </button>
+                    <a
+                      href="https://youtu.be/wmTE9DHvj-c"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-action btn-action-ghost"
+                    >
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="color: #ef4444;" aria-hidden="true">
+                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/>
+                      </svg>
+                      <span>Ver también en YouTube</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="tutorial-video-frame" data-tutorial-player>
+                  <video
+                    id="pc-tutorial-video"
+                    class="tutorial-html5-video"
+                    controls
+                    playsinline
+                    preload="none"
+                    poster="assets/img/PC/Interfaz de Nova DM.png"
+                  >
+                    <source src="assets/img/PC/TutorialPC-YouTube.mp4" type="video/mp4" />
+                    Tu navegador no soporta la reproducción de video HTML5.
+                  </video>
+
+                  <button
+                    type="button"
+                    class="tutorial-play-overlay"
+                    data-tutorial-overlay
+                    aria-label="Reproducir video tutorial de instalación"
+                  >
+                    <span class="tutorial-play-ring">
+                      <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+                        <polygon points="7 5 20 12 7 19 7 5" />
+                      </svg>
+                    </span>
+                    <span class="tutorial-play-label">Ver tutorial de instalación (con audio)</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. INFORMACIÓN DEL PROGRAMA + GUÍA COMPLETA RESALTADA DE LA EXTENSIÓN -->
+        <div id="guia-extension" class="band-tight">
+          <div class="container">
+            <!-- Información rápida del programa en PC -->
+            <div class="program-info-card spotlight-card reveal">
+              <div class="program-info-header">
+                <div class="section-eyebrow">INFORMACIÓN DEL PROGRAMA</div>
+                <h3>¿Qué incluye NovaDM en Windows?</h3>
+                <p class="muted-copy">
+                  NovaDM es un gestor de descargas liviano, gratuito y sin publicidad que combina
+                  velocidad multiparte con herramientas multimedia integradas para que no necesites
+                  instalar programas adicionales.
+                </p>
+              </div>
+              <div class="program-info-grid">
+                <div class="info-mini-item">
+                  <strong>Detección automática en navegador</strong>
+                  <span>Con la extensión activa en Chrome o Edge, aparece un botón flotante en YouTube y webs para descargar en 1 clic.</span>
+                </div>
+                <div class="info-mini-item">
+                  <strong>Navegador interno NovaCat</strong>
+                  <span>Incluye bloqueador de anuncios (AdBlock) para entrar a webs de películas o series y capturar videos directo.</span>
+                </div>
+                <div class="info-mini-item">
+                  <strong>Convertidor y recortador integrado</strong>
+                  <span>Pasa videos a MP3/MP4, comprime archivos pesados y recorta fragmentos desde la misma app.</span>
+                </div>
+                <div class="info-mini-item">
+                  <strong>Liviano y 100% gratis</strong>
+                  <span>Sin anuncios molestos, sin marcas de agua y sin límites de velocidad artificiales.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- GUÍA COMPLETA RESALTADA PASO A PASO -->
+            <div class="extension-guide-shell reveal">
+              <div class="extension-guide-head">
+                <div>
+                  <div class="featured-pill">
+                    <span class="featured-pill-dot" aria-hidden="true"></span>
+                    <span>GUÍA COMPLETA · PASO A PASO (SOLO SE HACE 1 VEZ)</span>
+                  </div>
+                  <h2 class="section-title">Cómo instalar y activar la extensión en Chrome o Edge</h2>
+                  <p class="section-desc">
+                    Sigue estos 7 pasos en orden para que el botón de descarga aparezca en tus videos.
+                  </p>
+                </div>
+              </div>
+
+              <ol class="bento-steps">
+                <li class="step-tile spotlight-card reveal" style="--delay: 0ms">
+                  <span class="step-index">01</span>
+                  <div class="step-content">
+                    <h4>Descarga e instala NovaDM</h4>
+                    <p>Baja el instalador oficial desde el botón de arriba e instálalo normalmente en tu PC.</p>
+                  </div>
+                </li>
+
+                <li class="step-tile spotlight-card reveal" style="--delay: 50ms">
+                  <span class="step-index">02</span>
+                  <div class="step-content">
+                    <h4>Abre la carpeta de la extensión</h4>
+                    <p>
+                      Abre NovaDM, ve a <strong>Ayuda → Extensión</strong> (ahí también tienes la guía)
+                      y haz clic en <strong>"Abrir carpeta"</strong>.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="step-tile spotlight-card reveal" style="--delay: 100ms">
+                  <span class="step-index">03</span>
+                  <div class="step-content">
+                    <h4>Guárdala en un lugar fijo</h4>
+                    <p>
+                      <strong>Copia o corta</strong> esa carpeta y pégala en un sitio donde la encuentres fácil
+                      (por ejemplo, en <em>Documentos</em> o en la carpeta anterior).
+                    </p>
+                  </div>
+                </li>
+
+                <li class="step-tile step-tile-wide spotlight-card reveal" style="--delay: 140ms">
+                  <span class="step-index">04</span>
+                  <div class="step-content">
+                    <h4>Abre las extensiones de tu navegador</h4>
+                    <p>Copia la dirección de tu navegador, pégala en la barra superior y pulsa Enter:</p>
+                    <div class="code-copy-grid">
+                      <div class="code-copy-pill">
+                        <span class="browser-tag">Google Chrome</span>
+                        <code>chrome://extensions</code>
+                        <button type="button" class="mini-copy-btn" data-copy="chrome://extensions">
+                          <span class="copy-label">Copiar</span>
+                        </button>
+                      </div>
+                      <div class="code-copy-pill">
+                        <span class="browser-tag">Microsoft Edge</span>
+                        <code>edge://extensions</code>
+                        <button type="button" class="mini-copy-btn" data-copy="edge://extensions">
+                          <span class="copy-label">Copiar</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="step-tile spotlight-card reveal" style="--delay: 180ms">
+                  <span class="step-index">05</span>
+                  <div class="step-content">
+                    <h4>Enciende Modo de desarrollador</h4>
+                    <p>Activa el interruptor de <strong>Modo de desarrollador</strong> en la página de extensiones.</p>
+                  </div>
+                </li>
+
+                <li class="step-tile spotlight-card reveal" style="--delay: 220ms">
+                  <span class="step-index">06</span>
+                  <div class="step-content">
+                    <h4>Carga la carpeta</h4>
+                    <p>
+                      Haz clic en <strong>"Cargar descomprimida"</strong> y selecciona la carpeta de la extensión
+                      que guardaste en el paso 3.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="step-tile step-tile-wide step-tile-success spotlight-card reveal" style="--delay: 260ms">
+                  <span class="step-index">07</span>
+                  <div class="step-content">
+                    <h4>¡Listo! Ya está conectada</h4>
+                    <p>
+                      La extensión quedará activada y conectada con NovaDM. Al reproducir videos verás el
+                      botón flotante para descargar con un clic:
+                    </p>
+                    <div class="mini-visual-pair">
+                      <button
+                        type="button"
+                        class="mini-shot-btn"
+                        data-lightbox-src="assets/img/PC/Ventana Emergente.png"
+                        data-lightbox-caption="Botón flotante de NovaDM sobre el video"
+                      >
+                        <img src="assets/img/PC/Ventana Emergente.png" alt="Botón flotante de NovaDM" loading="lazy" />
+                        <span>1. Botón flotante detectado</span>
+                      </button>
+                      <button
+                        type="button"
+                        class="mini-shot-btn"
+                        data-lightbox-src="assets/img/PC/Ventana para iniciar Descarga.png"
+                        data-lightbox-caption="Ventana de confirmación para elegir calidad e iniciar descarga"
+                      >
+                        <img src="assets/img/PC/Ventana para iniciar Descarga.png" alt="Ventana para iniciar descarga" loading="lazy" />
+                        <span>2. Eliges calidad y descargas</span>
+                      </button>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+
+              <div class="glass-accordion reveal" style="margin-top: 16px;" data-accordion>
+                <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-win-folder">
+                  <span>¿Por qué debo guardar la carpeta de la extensión en un lugar fijo?</span>
+                  <svg class="accordion-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="accordion-body" id="acc-win-folder" hidden>
+                  <p>
+                    Chrome y Edge cargan la extensión directamente desde esa carpeta cada vez que abres
+                    el navegador. Si la dejas en un lugar seguro (como <em>Documentos</em>) sin borrarla
+                    ni moverla, funcionará siempre sin errores.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. VISTA PREVIA DE CÓMO SE VE LA INTERFAZ (ABAJO, AL FINAL DEL PANEL PC) -->
+        <div id="vista-previa-pc" class="band">
           <div class="container showcase-section reveal">
-            <div class="section-eyebrow">VISTA PREVIA EN VIVO · WINDOWS PC</div>
-            <h2 class="section-title">Mira NovaDM en acción.</h2>
+            <div class="section-eyebrow">VISTA PREVIA DE LA INTERFAZ · WINDOWS PC</div>
+            <h2 class="section-title">Así se ve NovaDM en acción.</h2>
             <p class="section-desc">
-              Presentación automática de la interfaz, captura en YouTube, navegador NovaCat y
+              Presentación automática de la interfaz principal, captura en YouTube, navegador NovaCat y
               convertidor integrado. Cambia de módulo abajo para ver cada función.
             </p>
 
@@ -429,240 +709,6 @@
                   <span class="dock-dot"></span>
                   <span>Convertidor</span>
                 </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- DESCARGA WINDOWS -->
-        <div class="band-tight">
-          <div class="container">
-            <div class="bento-download-card spotlight-card reveal">
-              <div class="bento-download-top">
-                <div>
-                  <span class="eyebrow-chip">Windows 10 / 11 · v1.3.5</span>
-                  <h3>Descarga NovaDM para Windows</h3>
-                  <p class="muted-copy">
-                    El programa ya trae la extensión incluida, pero por ahora se activa manualmente
-                    en el navegador una sola vez (en una futura actualización será automático).
-                    Funciona igual en <strong>Google Chrome</strong> y <strong>Microsoft Edge</strong>.
-                  </p>
-                </div>
-                <a
-                  href="https://github.com/dannyreboleon15-wq/Novadm/releases/tag/v1.3.5"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-action btn-action-white"
-                >
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                    <polyline points="7 10 12 15 17 10" />
-                    <line x1="12" y1="15" x2="12" y2="3" />
-                  </svg>
-                  <span>Descargar NovaDM para Windows</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- VIDEO TUTORIAL OFICIAL DE INSTALACIÓN (LOCAL EN LA PÁGINA) -->
-        <div id="tutorial-pc" class="band">
-          <div class="container">
-            <div class="tutorial-video-card reveal">
-              <div class="tutorial-video-grid">
-                <div class="tutorial-video-info">
-                  <div class="section-eyebrow">VIDEO TUTORIAL DE INSTALACIÓN</div>
-                  <h2 class="section-title">Aprende a instalarlo en 2 minutos</h2>
-                  <p class="section-desc">
-                    Mira el video paso a paso aquí mismo sin salir de la página: te muestro
-                    exactamente cómo descargar NovaDM, instalar el programa y activar la extensión
-                    en Chrome o Edge sin complicaciones.
-                  </p>
-                  <div class="tutorial-video-actions">
-                    <button
-                      type="button"
-                      class="btn-action btn-action-white"
-                      data-tutorial-play-btn
-                    >
-                      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-                        <polygon points="7 5 20 12 7 19 7 5" />
-                      </svg>
-                      <span>Reproducir tutorial aquí</span>
-                    </button>
-                    <a
-                      href="https://youtu.be/wmTE9DHvj-c"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="btn-action btn-action-ghost"
-                    >
-                      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="color: #ef4444;" aria-hidden="true">
-                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/>
-                      </svg>
-                      <span>Ver también en YouTube</span>
-                    </a>
-                  </div>
-                </div>
-
-                <div class="tutorial-video-frame" data-tutorial-player>
-                  <video
-                    id="pc-tutorial-video"
-                    class="tutorial-html5-video"
-                    controls
-                    playsinline
-                    preload="none"
-                    poster="assets/img/PC/Interfaz de Nova DM.png"
-                  >
-                    <source src="assets/img/PC/TutorialPC-YouTube.mp4" type="video/mp4" />
-                    Tu navegador no soporta la reproducción de video HTML5.
-                  </video>
-
-                  <button
-                    type="button"
-                    class="tutorial-play-overlay"
-                    data-tutorial-overlay
-                    aria-label="Reproducir video tutorial de instalación"
-                  >
-                    <span class="tutorial-play-ring">
-                      <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
-                        <polygon points="7 5 20 12 7 19 7 5" />
-                      </svg>
-                    </span>
-                    <span class="tutorial-play-label">Ver tutorial de instalación (con audio)</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- GUÍA ESCRITA PASO A PASO WINDOWS -->
-        <div class="band-tight">
-          <div class="container">
-            <div class="section-header-left reveal">
-              <div class="section-eyebrow">GUÍA ESCRITA · 7 PASOS</div>
-              <h2 class="section-title">Activa la extensión en Chrome o Edge</h2>
-            </div>
-
-            <ol class="bento-steps">
-              <li class="step-tile spotlight-card reveal" style="--delay: 0ms">
-                <span class="step-index">01</span>
-                <div class="step-content">
-                  <h4>Descarga e instala NovaDM</h4>
-                  <p>Baja el instalador oficial desde el enlace de arriba e instálalo normalmente en tu PC.</p>
-                </div>
-              </li>
-
-              <li class="step-tile spotlight-card reveal" style="--delay: 50ms">
-                <span class="step-index">02</span>
-                <div class="step-content">
-                  <h4>Abre la carpeta de la extensión</h4>
-                  <p>
-                    Abre NovaDM, ve a <strong>Ayuda → Extensión</strong> (ahí también tienes la guía)
-                    y haz clic en <strong>"Abrir carpeta"</strong>.
-                  </p>
-                </div>
-              </li>
-
-              <li class="step-tile spotlight-card reveal" style="--delay: 100ms">
-                <span class="step-index">03</span>
-                <div class="step-content">
-                  <h4>Guárdala en un lugar fijo</h4>
-                  <p>
-                    <strong>Copia o corta</strong> esa carpeta y pégala en un sitio donde la encuentres fácil
-                    (por ejemplo, en <em>Documentos</em> o en la carpeta anterior).
-                  </p>
-                </div>
-              </li>
-
-              <li class="step-tile step-tile-wide spotlight-card reveal" style="--delay: 140ms">
-                <span class="step-index">04</span>
-                <div class="step-content">
-                  <h4>Abre las extensiones de tu navegador</h4>
-                  <p>Copia la dirección de tu navegador, pégala en la barra superior y pulsa Enter:</p>
-                  <div class="code-copy-grid">
-                    <div class="code-copy-pill">
-                      <span class="browser-tag">Google Chrome</span>
-                      <code>chrome://extensions</code>
-                      <button type="button" class="mini-copy-btn" data-copy="chrome://extensions">
-                        <span class="copy-label">Copiar</span>
-                      </button>
-                    </div>
-                    <div class="code-copy-pill">
-                      <span class="browser-tag">Microsoft Edge</span>
-                      <code>edge://extensions</code>
-                      <button type="button" class="mini-copy-btn" data-copy="edge://extensions">
-                        <span class="copy-label">Copiar</span>
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </li>
-
-              <li class="step-tile spotlight-card reveal" style="--delay: 180ms">
-                <span class="step-index">05</span>
-                <div class="step-content">
-                  <h4>Enciende Modo de desarrollador</h4>
-                  <p>Activa el interruptor de <strong>Modo de desarrollador</strong> en la página de extensiones.</p>
-                </div>
-              </li>
-
-              <li class="step-tile spotlight-card reveal" style="--delay: 220ms">
-                <span class="step-index">06</span>
-                <div class="step-content">
-                  <h4>Carga la carpeta</h4>
-                  <p>
-                    Haz clic en <strong>"Cargar descomprimida"</strong> y selecciona la carpeta de la extensión
-                    que guardaste en el paso 3.
-                  </p>
-                </div>
-              </li>
-
-              <li class="step-tile step-tile-wide step-tile-success spotlight-card reveal" style="--delay: 260ms">
-                <span class="step-index">07</span>
-                <div class="step-content">
-                  <h4>¡Listo! Ya está conectada</h4>
-                  <p>
-                    La extensión quedará activada y conectada con NovaDM. Al reproducir videos verás el
-                    botón flotante para descargar con un clic:
-                  </p>
-                  <div class="mini-visual-pair">
-                    <button
-                      type="button"
-                      class="mini-shot-btn"
-                      data-lightbox-src="assets/img/PC/Ventana Emergente.png"
-                      data-lightbox-caption="Botón flotante de NovaDM sobre el video"
-                    >
-                      <img src="assets/img/PC/Ventana Emergente.png" alt="Botón flotante de NovaDM" loading="lazy" />
-                      <span>1. Botón flotante detectado</span>
-                    </button>
-                    <button
-                      type="button"
-                      class="mini-shot-btn"
-                      data-lightbox-src="assets/img/PC/Ventana para iniciar Descarga.png"
-                      data-lightbox-caption="Ventana de confirmación para elegir calidad e iniciar descarga"
-                    >
-                      <img src="assets/img/PC/Ventana para iniciar Descarga.png" alt="Ventana para iniciar descarga" loading="lazy" />
-                      <span>2. Eliges calidad y descargas</span>
-                    </button>
-                  </div>
-                </div>
-              </li>
-            </ol>
-
-            <div class="glass-accordion reveal" style="margin-top: 16px;" data-accordion>
-              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-win-folder">
-                <span>¿Por qué debo guardar la carpeta de la extensión en un lugar fijo?</span>
-                <svg class="accordion-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9" />
-                </svg>
-              </button>
-              <div class="accordion-body" id="acc-win-folder" hidden>
-                <p>
-                  Chrome y Edge cargan la extensión directamente desde esa carpeta cada vez que abres
-                  el navegador. Si la dejas en un lugar seguro (como <em>Documentos</em>) sin borrarla
-                  ni moverla, funcionará siempre sin errores.
-                </p>
               </div>
             </div>
           </div>
@@ -933,7 +979,7 @@
 
                   <div class="ios-btn-row">
                     <a
-                      href="https://www.icloud.com/shortcuts/386bd6bfe2604d50b6c1147522f05673"
+                      href="https://www.icloud.com/shortcuts/b194fdde42644872b8acc69361edb344"
                       target="_blank"
                       rel="noopener noreferrer"
                       class="btn-action btn-action-white"
@@ -1131,7 +1177,7 @@
     </section>
 
     <!-- =======================================================================
-         FOOTER DE ANCHO COMPLETO CON INSTAGRAM, FACEBOOK Y YOUTUBE
+         FOOTER DE ANCHO COMPLETO CON INSTAGRAM, FACEBOOK, YOUTUBE Y CORREO
          ======================================================================= -->
     <footer id="soporte" class="site-footer-band">
       <div class="container site-footer reveal">
@@ -1141,8 +1187,9 @@
             <div>
               <p class="footer-credit">Creado por <strong>Sobreviviente Digital</strong> 🧭</p>
               <p class="footer-note">
-                ¿Tienes dudas al instalar? Escríbeme por mensaje privado en Instagram o Facebook,
-                o mira las guías en YouTube.
+                ¿Tienes alguna duda al instalar? Escríbeme por mensaje privado en Instagram o Facebook,
+                o envíame un correo a
+                <a href="mailto:dannyreboleon15@gmail.com" class="footer-email-link">dannyreboleon15@gmail.com</a>.
               </p>
             </div>
           </div>
@@ -1184,6 +1231,17 @@
                 <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/>
               </svg>
               <span>YouTube</span>
+            </a>
+
+            <a
+              href="mailto:dannyreboleon15@gmail.com"
+              class="social-pill social-pill-mail"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>dannyreboleon15@gmail.com</span>
             </a>
           </div>
         </div>
